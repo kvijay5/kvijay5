@@ -1,0 +1,19 @@
+{
+  "name": "kvijay5-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-bloat TypeScript SVG generator for the kvijay5 GitHub profile README",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "generate": "tsx scripts/generate.ts",
+    "generate:mock": "tsx scripts/generate.ts --mock",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
